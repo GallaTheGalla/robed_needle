@@ -1,0 +1,17 @@
+descript
+{
+	version,1
+}
+
+surface0
+{
+	animation1.interval,bind
+	animation1.pattern0,overlay,1,0,0,0
+	
+	animation2.interval,bind
+	animation2.pattern0,overlay,2,0,0,0
+
+	animation3.interval,bind
+	animation3.pattern0,overlay,3,0,0,0
+	animation3.option,background
+}
